@@ -1,4 +1,4 @@
-Use the following guide to install the most recent (developer) version of this chrome extension. Please bear in mind that this is a current working copy of the code and not all code I commit is bug free. If you encounter any issues using this version, could you please post them in the [beta issues thread](https://github.com/deanoemcke/thegreatsuspender/issues/102).
+Use the following guide to install the most recent (developer) version of this chrome extension. Please bear in mind that this is a current working copy of the code and not all code I commit is bug free. If you encounter any issues using this version, could you please create a new gitHub issue for it.
 
 1. Check out the latest version from GitHub onto your local computer (or download the zip-file at https://github.com/deanoemcke/thegreatsuspender/archive/master.zip and extract the folder to a permanent location).
 2. In Chrome, go to Tools -> Extensions; in Opera, go to Opera -> Extensions
