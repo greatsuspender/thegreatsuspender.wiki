@@ -1,1 +1,1 @@
-This Plugin is considered malicious see [this issue](https://github.com/greatsuspender/thegreatsuspender/issues/1263). Please look for an alternative like https://chrome.google.com/webstore/detail/the-marvellous-suspender/noogafoofpebimajpfpamcfhoaifemoa?hl=en
+This Plugin is considered malicious see [this issue](https://github.com/greatsuspender/thegreatsuspender/issues/1263). Please look for an alternative like https://chrome.google.com/webstore/detail/the-marvellous-suspender/
